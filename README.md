@@ -20,7 +20,16 @@ git clone https://github.com/catdrinkslemonade/your-repo-name.git
 cd your-repo-name
 ```
 
+2. install the dependencies:
 
+```bash
+npm install
+```
+3. Start the App.js using:
+
+```bash
+npm start
+```
 
 4. Open [http://localhost:3000](http://localhost:3000/) in your browser.
 
